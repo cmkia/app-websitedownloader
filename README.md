@@ -15,7 +15,16 @@ Uma ferramenta web para baixar réplicas completas de sites, incluindo conteúdo
 
 ## 🚀 Deploy em Produção
 
-Veja o arquivo [DEPLOY.md](DEPLOY.md) para instruções completas de deploy no Render, Railway, ou outros serviços.
+**Rodando hoje:** [designsystem.cmkia.com](https://designsystem.cmkia.com), na VPS
+da cmkia, atrás de login do Clerk e com acesso por token para máquinas. A
+documentação dessa instalação está em [docs/vps/](docs/vps/README.md) —
+[arquitetura e isolamento de rede](docs/vps/ARQUITETURA.md),
+[uso por API](docs/vps/API.md) e [armadilhas](docs/vps/ARMADILHAS.md).
+
+Para subir em outro lugar (Render, Railway e afins), veja [DEPLOY.md](DEPLOY.md).
+
+> ⚠️ Este app não tem autenticação no código e busca qualquer URL do lado do
+> servidor. Não o exponha na internet sem algo autenticando na frente.
 
 
 ## 🛠️ Desenvolvimento Local
